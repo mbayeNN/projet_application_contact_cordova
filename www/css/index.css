@@ -1,0 +1,145 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.contact-card {
+    background: white;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+/* ===== PAGE DETAIL MODERNE ===== */
+
+.custom-detail {
+    background-color: #f2f2f7;
+}
+
+
+
+.custom-content {
+    text-align: center;
+}
+
+/* Avatar */
+.avatar-container {
+    margin-top: 30px;
+}
+
+.avatar-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    background: #ddd;
+}
+
+/* Nom */
+.contact-name {
+    margin-top: 15px;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+/* Carte infos */
+.info-card {
+    margin: 30px 15px;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+}
+
+/* Chaque ligne */
+.info-item {
+    padding: 18px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    display: block;
+    font-size: 12px;
+    color: gray;
+    margin-bottom: 4px;
+}
+
+.info-value {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* ===== PAGE AJOUT CONTACT ===== */
+
+.custom-add {
+    background-color: #f2f2f7;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.custom-header {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+.custom-back {
+    color: #007aff !important;
+}
+
+.custom-content {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.avatar-container {
+    margin-bottom: 20px;
+}
+
+.avatar-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: #ddd;
+}
+
+.form-card {
+    background-color: #ffffff;
+    margin: 0 15px 20px 15px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    text-align: left;
+}
+
+.form-item {
+    margin-bottom: 15px;
+}
+
+.form-item label {
+    display: block;
+    font-size: 13px;
+    color: gray;
+    margin-bottom: 5px;
+}
+
+.form-item input {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+
+
+/* Footer */
+.custom-footer {
+    background-color: #ffffff !important;
+    border-top: 1px solid #ddd;
+}

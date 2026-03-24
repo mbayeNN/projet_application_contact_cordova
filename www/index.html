@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>ContacTel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- jQuery Mobile CSS -->
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile.structure-1.4.5.min.css">
+    <link rel="stylesheet" href="css/colorContactel.min.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/jquery.mobile.icons.min.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+</head>
+<body>
+
+<!-- ================= PAGE LISTE CONTACTS ================= -->
+<div id="profilePage" data-role="page" data-theme="b">
+    <div data-role="header"><h1>ContacTel</h1></div>
+    <div role="main" class="ui-content">
+        <a href="#addPage" data-role="button" data-icon="plus" data-iconpos="right">Ajouter un contact</a>
+        <ul id="contactList" data-role="listview" data-inset="true" data-filter="true"
+            data-filter-placeholder="Rechercher un contact..."></ul>
+    </div>
+    <div data-role="footer" data-position="fixed"><h4>M2GLs &copy; 2026</h4></div>
+</div>
+
+<!-- ================= PAGE DETAILS CONTACT ================= -->
+<div id="detailPage" data-role="page" data-theme="b">
+    <div data-role="header">
+        <a href="#profilePage" data-icon="back" data-iconpos="notext"></a>
+        <h1>Détails Contact</h1>
+    </div>
+    <div role="main" class="ui-content">
+        <div class="avatar-container"><img src="img/contact.png" class="avatar-img"></div>
+        <h1 id="detailName" class="contact-name"></h1>
+        <div class="info-card">
+            <div class="info-item"><span class="info-label">Téléphone</span><span id="detailPhone" class="info-value"></span></div>
+            <div class="info-item"><span class="info-label">Email</span><span id="detailEmail" class="info-value"></span></div>
+        </div>
+        <button id="editContact" class="custom-btn">Modifier</button>
+        <button id="deleteContact" class="custom-btn" style="background-color:red;color:white;">Supprimer</button>
+    </div>
+    <div data-role="footer" data-position="fixed"><h4>M2GLs &copy; 2026</h4></div>
+</div>
+
+<!-- ================= PAGE AJOUT CONTACT ================= -->
+<div id="addPage" data-role="page" data-theme="b">
+    <div data-role="header">
+        <a href="#profilePage" data-icon="back" data-iconpos="notext"></a>
+        <h1>Ajouter Contact</h1>
+    </div>
+    <div role="main" class="ui-content">
+        <div class="avatar-container"><img src="img/contact.png" class="avatar-img"></div>
+        <div class="form-card">
+            <div class="form-item"><label for="newName">Nom</label><input type="text" id="newName"></div>
+            <div class="form-item"><label for="newPhone">Téléphone</label><input type="tel" id="newPhone"></div>
+            <div class="form-item"><label for="newEmail">Email</label><input type="email" id="newEmail" placeholder="Ex: email@exemple.com"></div>
+        </div>
+        <button id="saveContact" class="custom-btn">Enregistrer</button>
+    </div>
+    <div data-role="footer" data-position="fixed"><h4>M2GLs &copy; 2026</h4></div>
+</div>
+
+<!-- ================= PAGE MODIFICATION CONTACT ================= -->
+<div id="editPage" data-role="page" data-theme="b">
+    <div data-role="header">
+        <a href="#detailPage" data-icon="back" data-iconpos="notext"></a>
+        <h1>Modifier Contact</h1>
+    </div>
+    <div role="main" class="ui-content">
+        <div class="avatar-container"><img src="img/contact.png" class="avatar-img"></div>
+        <div class="form-card">
+            <div class="form-item"><label for="editName">Nom</label><input type="text" id="editName"></div>
+            <div class="form-item"><label for="editPhone">Téléphone</label><input type="tel" id="editPhone"></div>
+            <div class="form-item"><label for="editEmail">Email</label><input type="email" id="editEmail" placeholder="Ex: email@exemple.com"></div>
+        </div>
+        <button id="updateContact" class="custom-btn">Enregistrer les Modifications</button>
+    </div>
+    <div data-role="footer" data-position="fixed"><h4>M2GLs &copy; 2026</h4></div>
+</div>
+
+<script type="module" src="js/index.js"></script>
+<script src="cordova.js"></script>
+</body>
+</html>
